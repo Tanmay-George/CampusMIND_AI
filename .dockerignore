@@ -1,0 +1,18 @@
+.git
+.github
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+node_modules
+frontend/node_modules
+frontend/dist
+data
+.env
+.env.local
+*.log
+.DS_Store
+docs
+# Imported source files may contain confidential data; never send them to the builder.
+private_data/

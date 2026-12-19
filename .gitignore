@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.npm/
+
+# Databases & local env
+.env
+.env.local
+data/*.db
+data/*.db-journal
+data/*.db-wal
+*.sqlite3
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+# User-provided imports and other private runtime data must never be committed
+private_data/
+data/*.sqlite
+data/*.sqlite-*
+data/*.db-shm
+data/*.token
+# Untracked CSVs may contain sensitive data. Already tracked sample files remain tracked.
+*.csv
+# Only these known, synthetic example CSVs are safe to include in a new repository.
+!sample_data/campus_demo_upload.csv
+!sample_data/campus_malformed_test.csv
+!ml/artifacts/synthetic_campus_90d.csv
